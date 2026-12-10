@@ -18,7 +18,7 @@ COPY src/LastSeat.Api src/LastSeat.Api
 COPY --from=web /src/src/LastSeat.Api/wwwroot src/LastSeat.Api/wwwroot
 RUN dotnet publish src/LastSeat.Api -c Release -o /app --no-restore
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0.15
+FROM mcr.microsoft.com/dotnet/aspnet:10.0.16
 WORKDIR /app
 COPY --from=api /app .
 ENV ASPNETCORE_URLS=http://+:8080
