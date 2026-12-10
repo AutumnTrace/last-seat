@@ -9,7 +9,7 @@ RUN npm ci --workspace web
 COPY web web
 RUN npm run build --workspace web
 
-FROM mcr.microsoft.com/dotnet/sdk:10.0.404 AS api
+FROM mcr.microsoft.com/dotnet/sdk:10.0.405 AS api
 WORKDIR /src
 COPY global.json Directory.Build.props Directory.Packages.props ./
 COPY src/LastSeat.Api/LastSeat.Api.csproj src/LastSeat.Api/
