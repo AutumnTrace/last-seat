@@ -9,9 +9,9 @@
     "race": "node record/race-50.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
-    "sharp": "0.35.5",
+    "@playwright/test": "1.66.0",
+    "sharp": "0.35.6",
     "@axe-core/playwright": "4.14.1",
-    "@types/node": "24.19.4"
+    "@types/node": "24.19.5"
   }
 }
